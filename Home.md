@@ -6,7 +6,7 @@ Welcome to visit Planner24!
 📒Scrum
 <div markdown="1">
 
-- [[Scrum #1 (25.03.11)|Scrum #1 (25.03.11)]]
+- [Scrum #1 (25.03.10‐25.03.12)](https://github.com/Planner24/planner24/wiki/Scrum-%231-(25.03.10%E2%80%9025.03.12))
 
 </div>
 
