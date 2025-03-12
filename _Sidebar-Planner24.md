@@ -1,4 +1,4 @@
-# [Planner24](https://github.com/Planner24/planner24/wiki)
+# [🏠Planner24](https://github.com/Planner24/planner24/wiki)
 
 ## 📆Daily
 
