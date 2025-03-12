@@ -6,7 +6,7 @@
 <summary>📒Scrum</summary>
 <div markdown="1">
 
-- [[|]]
+- [[Scrum #1 (25.03.11)|Scrum #1 (25.03.11)]]
 
 </div>
 </details>
