@@ -24,6 +24,7 @@
 <summary>ℹ️Convention</summary>
 <div markdown="1">
 
+- [[Ground Rule|Ground Rule]]
 - [[Commit Convention|Commit Convention]]
 
 </div>
