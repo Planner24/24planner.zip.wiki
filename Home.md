@@ -17,12 +17,9 @@ Welcome to visit Planner24!
 
 </div>
 
-ℹ️Convention
-<div markdown="1">
+## ℹ️Convention
 
 - [[Ground Rule|Ground Rule]]
 - [[Commit Convention|Commit Convention]]
 - [[Pull Request Convention|Pull Request Convention]]
 - [[GitHub Flow with Jira|GitHub Flow with Jira]]
-
-</div>
