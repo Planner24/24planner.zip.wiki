@@ -15,9 +15,9 @@ Welcome to visit Planner24!
 
 - [[Meeting Log #1 (25.03.10)|Meeting Log #1 (25.03.10)]]
 - [[Meeting Log #2 (25.03.11)|Meeting Log #2 (25.03.11)]]
-- [[Meeting Log #3 (25.03.12)|Meeting Log #2 (25.03.12)]]
-- [[Meeting Log #4 (25.03.13)|Meeting Log #2 (25.03.13)]]
-- [[Meeting Log #5 (25.03.14)|Meeting Log #2 (25.03.14)]]
+- [[Meeting Log #3 (25.03.12)|Meeting Log #3 (25.03.12)]]
+- [[Meeting Log #4 (25.03.13)|Meeting Log #4 (25.03.13)]]
+- [[Meeting Log #5 (25.03.14)|Meeting Log #5 (25.03.14)]]
 
 </div>
 
