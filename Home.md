@@ -16,3 +16,13 @@ Welcome to visit Planner24!
 - [[Meeting Log #1 (25.03.10)|Meeting Log #1 (25.03.10)]]
 
 </div>
+
+ℹ️Convention
+<div markdown="1">
+
+- [[Ground Rule|Ground Rule]]
+- [[Commit Convention|Commit Convention]]
+- [[Pull Request Convention|Pull Request Convention]]
+- [[GitHub Flow with Jira|GitHub Flow with Jira]]
+
+</div>
