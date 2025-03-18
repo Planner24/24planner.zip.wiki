@@ -7,6 +7,8 @@
 <div markdown="1">
 
 - [Scrum #1 (25.03.10-25.03.14)](https://github.com/Planner24/planner24/wiki/Scrum-%231-(25.03.10%E2%80%9025.03.14))
+- [[Scrum #2 (25.03.17)|Scrum #2 (25.03.17)]]
+- [[Scrum #3 (25.03.18)|Scrum #3 (25.03.18)]]
 
 </div>
 </details>
