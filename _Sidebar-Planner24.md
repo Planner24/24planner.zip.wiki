@@ -26,6 +26,7 @@
 - [[Meeting Log #4 (25.03.13)|Meeting Log #4 (25.03.13)]]
 - [[Meeting Log #5 (25.03.14)|Meeting Log #5 (25.03.14)]]
 - [[Meeting Log #6 (25.03.19)|Meeting Log #6 (25.03.19)]]
+- [[Meeting Log #7 (25.03.21)|Meeting Log #7 (25.03.21)]]
 
 </div>
 </details>
