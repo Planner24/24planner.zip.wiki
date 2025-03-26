@@ -1,5 +1,9 @@
-# Planner24
-Welcome to visit Planner24!
+## 🏠이사모음.zip
+
+- 기획 `03.10-03.14`
+- Mvp 완성 `03.15-03.26`
+- 부가 기능 추가 `03.27-03.31`
+- 문서 작업 `04.01-04.04`
 
 ## 📆Daily
 
@@ -23,14 +27,14 @@ Welcome to visit Planner24!
 ✍️Meeting Log
 <div markdown="1">
 
-**기획 주간 (03.10~03.14)**
+**기획 주간 (03.10-03.14)**
 - [[Meeting Log #1 (25.03.10)|Meeting Log #1 (25.03.10)]]
 - [[Meeting Log #2 (25.03.11)|Meeting Log #2 (25.03.11)]]
 - [[Meeting Log #3 (25.03.12)|Meeting Log #3 (25.03.12)]]
 - [[Meeting Log #4 (25.03.13)|Meeting Log #4 (25.03.13)]]
 - [[Meeting Log #5 (25.03.14)|Meeting Log #5 (25.03.14)]]
 
-**개발 주간 (03.15~03.31)**
+**개발 주간 (03.15-03.31)**
 - [[Meeting Log #6 (25.03.19)|Meeting Log #6 (25.03.19)]]
 - [[Meeting Log #7 (25.03.21)|Meeting Log #7 (25.03.21)]]
 
