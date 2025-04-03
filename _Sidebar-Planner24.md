@@ -36,7 +36,7 @@
 - [[Meeting Log #6 (25.03.19)|Meeting Log #6 (25.03.19)]]
 - [[Meeting Log #7 (25.03.21)|Meeting Log #7 (25.03.21)]]
 - [[Meeting Log #8 (25.03.26)|Meeting Log #8 (25.03.26)]]
-- [Meeting Log #9 (25.04.01~25.04.03)](https://github.com/Planner24/24planner.zip/wiki/Meeting-Log-%239-(25.04.01~25.04.03))
+- [Meeting Log #9 (25.04.01-25.04.03)](https://github.com/Planner24/24planner.zip/wiki/Meeting-Log-%239-(25.04.01-25.04.03))
 
 </div>
 </details>
