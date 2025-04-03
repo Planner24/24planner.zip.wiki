@@ -7,7 +7,7 @@
 
 ## 📆Daily
 
-📒Scrum
+### **📒Scrum**
 <div markdown="1">
 
 - [Scrum #1 (25.03.10‐25.03.14)](https://github.com/Planner24/planner24/wiki/Scrum-%231-(25.03.10%E2%80%9025.03.14))
@@ -21,10 +21,16 @@
 - [[Scrum #9 (25.03.26)|Scrum #9 (25.03.26)]]
 - [[Scrum #10 (25.03.27)|Scrum #10 (25.03.27)]]
 - [[Scrum #11 (25.03.28)|Scrum #11 (25.03.28)]]
+- [[Scrum #12 (25.03.29)|Scrum #12 (25.03.29)]]
+- [[Scrum #13 (25.03.30)|Scrum #13 (25.03.30)]]
+- [[Scrum #14 (25.03.31)|Scrum #14 (25.03.31)]]
+- [[Scrum #15 (25.04.01)|Scrum #15 (25.04.01)]]
+- [[Scrum #16 (25.04.01)|Scrum #16 (25.04.02)]]
+- [[Scrum #17 (25.04.01)|Scrum #17 (25.04.03)]]
 
 </div>
 
-✍️Meeting Log
+### **✍️Meeting Log**
 <div markdown="1">
 
 **기획 주간 (03.10-03.14)**
@@ -37,6 +43,7 @@
 **개발 주간 (03.15-03.31)**
 - [[Meeting Log #6 (25.03.19)|Meeting Log #6 (25.03.19)]]
 - [[Meeting Log #7 (25.03.21)|Meeting Log #7 (25.03.21)]]
+- [[Meeting Log #8 (25.03.26)|Meeting Log #8 (25.03.26)]]
 
 </div>
 
