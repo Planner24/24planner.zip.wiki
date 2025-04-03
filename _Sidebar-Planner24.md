@@ -17,6 +17,10 @@
 - [[Scrum #9 (25.03.26)|Scrum #9 (25.03.26)]]
 - [[Scrum #10 (25.03.27)|Scrum #10 (25.03.27)]]
 - [[Scrum #11 (25.03.28)|Scrum #11 (25.03.28)]]
+- [[Scrum #12 (25.03.31)|Scrum #12 (25.03.31)]]
+- [[Scrum #13 (25.04.01)|Scrum #13 (25.04.01)]]
+- [[Scrum #14 (25.04.02)|Scrum #14 (25.04.02)]]
+- [[Scrum #15 (25.04.03)|Scrum #15 (25.04.03)]]
 </div>
 </details>
 
@@ -31,6 +35,7 @@
 - [[Meeting Log #5 (25.03.14)|Meeting Log #5 (25.03.14)]]
 - [[Meeting Log #6 (25.03.19)|Meeting Log #6 (25.03.19)]]
 - [[Meeting Log #7 (25.03.21)|Meeting Log #7 (25.03.21)]]
+- [[Meeting Log #8 (25.03.26)|Meeting Log #8 (25.03.26)]]
 
 </div>
 </details>
